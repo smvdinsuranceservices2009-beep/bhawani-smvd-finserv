@@ -1,0 +1,773 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+
+<title>BHAWANI SMVD FINSERV | Insurance Services</title>
+<meta name="description" content="BHAWANI SMVD FINSERV, Faridabad. Explore life, health, car and bike insurance information and contact our office.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+:root{
+ --navy:#101b35;
+ --navy2:#182b50;
+ --gold:#e7b84d;
+ --gold2:#f7d98b;
+ --blue:#315eae;
+ --cream:#faf8f2;
+ --white:#fff;
+ --muted:#778197;
+ --border:#e9edf3;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{
+ font-family:'DM Sans',sans-serif;
+ background:#f8f9fc;color:var(--navy);
+}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+.container{width:min(1120px,calc(100% - 38px));margin:auto}
+
+/* HEADER */
+header{
+ position:sticky;top:0;z-index:100;
+ background:#fff;border-bottom:1px solid #edf0f5;
+}
+.nav{
+ max-width:1200px;margin:auto;padding:13px 22px;
+ display:flex;align-items:center;justify-content:space-between;
+}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-logo{
+ width:48px;height:48px;border-radius:14px;
+ background:linear-gradient(145deg,#182b50,#0c1428);
+ color:var(--gold);display:grid;place-items:center;
+ font-size:22px;border:1px solid #d5ae53;
+}
+.brand-name{font:800 15px Manrope;letter-spacing:-.3px}
+.brand-sub{font-size:9px;letter-spacing:2.5px;color:#a17a2d;margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{font-size:12px;font-weight:700;color:#48536a}
+.nav-links a:hover{color:var(--blue)}
+.nav-cta{
+ background:var(--navy);color:#fff!important;
+ padding:12px 17px;border-radius:8px;
+}
+.menu-btn{display:none;background:none;border:0;font-size:22px;color:var(--navy)}
+
+/* HERO */
+.hero{
+ background:
+ radial-gradient(circle at 85% 25%,#d7ae4a20,transparent 30%),
+ linear-gradient(115deg,#0d1830,#1b3159);
+ color:white;position:relative;overflow:hidden;
+}
+.hero:before{
+ content:"";position:absolute;width:420px;height:420px;
+ border:1px solid #ffffff17;border-radius:50%;
+ right:-120px;top:-150px;
+ box-shadow:0 0 0 50px #ffffff08,0 0 0 100px #ffffff05;
+}
+.hero-content{
+ position:relative;z-index:1;padding:94px 0 115px;
+ max-width:760px;
+}
+.eyebrow{
+ color:var(--gold);font-size:11px;font-weight:800;
+ letter-spacing:3px;margin-bottom:23px;
+}
+.hero h1{
+ font:800 clamp(37px,6vw,66px)/1.13 Manrope;
+ letter-spacing:-2px;margin-bottom:22px;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{
+ color:#d2dced;font-size:15px;
+ line-height:1.9;max-width:560px;
+}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+.btn{
+ display:inline-flex;align-items:center;justify-content:center;
+ gap:10px;padding:14px 21px;border-radius:9px;
+ font-size:13px;font-weight:800;border:0;cursor:pointer;
+ transition:.2s;
+}
+.btn-gold{background:var(--gold);color:#19223a}
+.btn-outline{border:1px solid #ffffff66;color:white}
+.btn:hover{transform:translateY(-2px)}
+.hero-bottom{
+ margin-top:40px;display:flex;gap:25px;flex-wrap:wrap;
+ color:#d5dcec;font-size:11px;
+}
+.hero-bottom i{color:var(--gold);margin-right:7px}
+
+/* TRUST */
+.trust{
+ position:relative;margin-top:-35px;z-index:2;
+ background:white;border-radius:15px;padding:25px;
+ box-shadow:0 12px 35px #14274b12;
+ display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+}
+.trust-item{display:flex;align-items:center;gap:13px}
+.trust-icon{
+ width:45px;height:45px;border-radius:12px;
+ display:grid;place-items:center;background:#f9f3e6;
+ color:#b18429;font-size:19px;
+}
+.trust-item strong{font-size:13px;display:block}
+.trust-item small{font-size:11px;color:var(--muted)}
+
+/* COMMON */
+section{padding:82px 0}
+.section-head{text-align:center;margin-bottom:42px}
+.section-head small{
+ color:#a57c2a;font-weight:800;letter-spacing:2.5px;
+ font-size:10px;
+}
+.section-head h2{
+ font:800 clamp(27px,4vw,37px) Manrope;
+ margin:12px 0;color:var(--navy);
+ letter-spacing:-1px;
+}
+.section-head p{font-size:13px;color:var(--muted);line-height:1.8}
+
+/* SERVICES */
+.services-grid{
+ display:grid;grid-template-columns:repeat(4,1fr);gap:17px;
+}
+.service-card{
+ background:#fff;border:1px solid var(--border);
+ padding:25px 19px;border-radius:15px;
+ transition:.25s;position:relative;overflow:hidden;
+}
+.service-card:hover{
+ transform:translateY(-6px);
+ box-shadow:0 15px 35px #14274b13;
+ border-color:#e6c77d;
+}
+.service-icon{
+ width:53px;height:53px;border-radius:15px;
+ display:grid;place-items:center;
+ background:#f9f3e6;color:#a67a23;font-size:23px;
+ margin-bottom:21px;
+}
+.service-card h3{font:800 16px Manrope;margin-bottom:11px}
+.service-card p{
+ color:var(--muted);font-size:12px;line-height:1.8;
+ min-height:66px;
+}
+.service-card a{
+ color:#a47b2b;font-size:11px;font-weight:800;
+ display:inline-block;margin-top:18px;
+}
+
+/* ABOUT */
+.about-section{background:white}
+.about-grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:50px;align-items:center;
+}
+.about-visual{
+ min-height:330px;border-radius:20px;
+ background:linear-gradient(145deg,#142343,#263d67);
+ padding:35px;color:white;position:relative;
+ overflow:hidden;display:flex;flex-direction:column;
+ justify-content:center;
+}
+.about-visual:after{
+ content:"";position:absolute;width:230px;height:230px;
+ border:1px solid #ffffff22;border-radius:50%;
+ right:-60px;bottom:-90px;
+ box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff06;
+}
+.about-visual i{font-size:48px;color:var(--gold);margin-bottom:25px}
+.about-visual h3{font:800 25px Manrope;line-height:1.4}
+.about-visual p{color:#d0d9e9;font-size:13px;line-height:1.8;margin-top:13px}
+.about-text small{color:#a47b2b;font-weight:800;letter-spacing:2px}
+.about-text h2{font:800 32px Manrope;margin:13px 0 17px}
+.about-text p{color:var(--muted);font-size:13px;line-height:2}
+.check-grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:16px;margin-top:25px;
+}
+.check-grid span{font-size:12px;font-weight:700}
+.check-grid i{color:#b58a36;margin-right:8px}
+
+/* ENQUIRY */
+.enquiry-section{
+ background:linear-gradient(180deg,#f0f3f9,#f8f9fc);
+}
+.form-card{
+ max-width:760px;margin:auto;background:#fff;
+ border:1px solid var(--border);
+ padding:35px;border-radius:18px;
+ box-shadow:0 12px 35px #1627480b;
+}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
+.field label{
+ display:block;font-size:12px;font-weight:800;margin-bottom:8px;
+}
+.field input,.field select,.field textarea{
+ width:100%;padding:14px 13px;
+ border:1px solid #dfe4ed;border-radius:9px;
+ outline:none;background:#fff;color:var(--navy);
+ font-size:13px;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+ border-color:#b18a38;box-shadow:0 0 0 3px #e7b84d20;
+}
+.field.full{grid-column:1/-1}
+.field textarea{resize:vertical;min-height:100px}
+.consent{
+ display:flex;align-items:flex-start;gap:9px;
+ margin-top:18px;font-size:11px;line-height:1.7;
+ color:var(--muted);
+}
+.consent input{margin-top:3px}
+.submit-btn{
+ width:100%;margin-top:23px;background:var(--navy);
+ color:white;padding:16px;border:0;border-radius:9px;
+ font-weight:800;cursor:pointer;
+}
+.submit-btn i{color:var(--gold);margin-left:8px}
+.form-note{font-size:10px;color:var(--muted);line-height:1.7;margin-top:13px}
+.send-options{
+ display:none;margin-top:20px;padding:20px;
+ background:#f4f7fc;border-radius:12px;
+}
+.send-options h3{font-size:15px;margin-bottom:8px}
+.send-options p{font-size:12px;color:var(--muted);line-height:1.7}
+.send-buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}
+.send-buttons a{
+ display:flex;justify-content:center;align-items:center;gap:8px;
+ padding:14px 8px;border-radius:9px;
+ color:white;font-size:12px;font-weight:800;
+}
+.whatsapp{background:#188c54}
+.email{background:#244d91}
+
+/* OFFICE */
+.office-card{
+ background:linear-gradient(120deg,#101b35,#233b65);
+ color:white;border-radius:19px;padding:35px;
+ display:grid;grid-template-columns:1.2fr .8fr;gap:30px;
+ align-items:center;
+}
+.office-card h3{font:800 24px Manrope;margin:12px 0}
+.office-card p{font-size:13px;line-height:1.9;color:#d0d9e8}
+.office-card .location-icon{font-size:29px;color:var(--gold)}
+.office-card .btn{margin-top:22px}
+.office-details{
+ border-left:1px solid #ffffff30;padding-left:25px;
+}
+.office-details div{display:flex;gap:13px;margin:14px 0;align-items:flex-start}
+.office-details i{color:var(--gold);margin-top:4px}
+.office-details span{font-size:12px;line-height:1.8;color:#e0e6f1}
+
+/* CONTACT */
+.contact-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:15px;
+}
+.contact-card{
+ background:white;border:1px solid var(--border);
+ border-radius:14px;padding:24px;text-align:center;
+}
+.contact-card i{font-size:24px;color:#b18a38;margin-bottom:15px}
+.contact-card h3{font:800 14px Manrope;margin-bottom:9px}
+.contact-card p{font-size:12px;color:var(--muted);line-height:1.8}
+.contact-card a{color:#315eae;font-weight:800}
+
+/* FOOTER */
+footer{background:#0b1429;color:white;padding:43px 0 22px}
+.footer-top{
+ display:flex;justify-content:space-between;
+ gap:30px;flex-wrap:wrap;
+}
+.footer-brand{max-width:420px}
+.footer-brand p{font-size:12px;color:#b8c4da;line-height:1.9;margin-top:15px}
+.footer-links h4{font-size:13px;margin-bottom:15px;color:var(--gold)}
+.footer-links a{display:block;color:#c6d0df;font-size:12px;margin:10px 0}
+.footer-bottom{
+ border-top:1px solid #ffffff20;margin-top:30px;
+ padding-top:20px;color:#aebbd0;font-size:10px;line-height:1.9;
+}
+.disclaimer{margin-top:13px;color:#aebbd0}
+.copyright{margin-top:20px}
+
+/* MOBILE */
+@media(max-width:850px){
+ .nav-links{
+  display:none;position:absolute;top:74px;left:0;width:100%;
+  background:#fff;padding:22px;flex-direction:column;
+  align-items:stretch;gap:19px;
+  box-shadow:0 10px 20px #14274b13;
+ }
+ .nav-links.open{display:flex}
+ .menu-btn{display:block}
+ .services-grid{grid-template-columns:repeat(2,1fr)}
+ .about-grid{gap:25px}
+}
+@media(max-width:580px){
+ .container{width:calc(100% - 30px)}
+ .hero-content{padding:72px 0 90px}
+ .hero h1{letter-spacing:-1.5px}
+ .trust{grid-template-columns:1fr;padding:20px}
+ section{padding:65px 0}
+ .services-grid{gap:11px}
+ .service-card{padding:18px 13px}
+ .service-card h3{font-size:14px}
+ .service-card p{font-size:11px}
+ .service-card p{min-height:85px}
+ .about-grid{grid-template-columns:1fr}
+ .about-visual{min-height:260px}
+ .about-text h2{font-size:27px}
+ .form-card{padding:22px 16px}
+ .form-grid{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
+ .send-buttons{grid-template-columns:1fr}
+ .office-card{grid-template-columns:1fr;padding:25px}
+ .office-details{border-left:0;border-top:1px solid #ffffff30;padding:15px 0 0}
+ .contact-grid{grid-template-columns:1fr}
+ .footer-top{flex-direction:column}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+ <div class="nav">
+  <a href="#home" class="brand">
+   <div class="brand-logo"><i class="fa-solid fa-shield-halved"></i></div>
+   <div>
+    <div class="brand-name">BHAWANI SMVD FINSERV</div>
+    <div class="brand-sub">INSURANCE SERVICES</div>
+   </div>
+  </a>
+
+  <nav class="nav-links" id="navLinks">
+   <a href="#home">Home</a>
+   <a href="#services">Insurance</a>
+   <a href="#about">About Us</a>
+   <a href="#enquiry">Enquiry</a>
+   <a href="#office">Office</a>
+   <a href="#contact" class="nav-cta">Contact Us</a>
+  </nav>
+
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">
+   <i class="fa-solid fa-bars"></i>
+  </button>
+ </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">WELCOME TO BHAWANI SMVD FINSERV</div>
+
+   <h1>Protection For Today.<br><span>Confidence For Tomorrow.</span></h1>
+
+   <p>
+    Explore life, health and motor insurance options.
+    Get information and personal assistance for your insurance enquiries.
+   </p>
+
+   <div class="hero-buttons">
+    <a href="#services" class="btn btn-gold">
+     Explore Services <i class="fa-solid fa-arrow-right"></i>
+    </a>
+    <a href="#enquiry" class="btn btn-outline">
+     Get Assistance <i class="fa-solid fa-headset"></i>
+    </a>
+   </div>
+
+   <div class="hero-bottom">
+    <span><i class="fa-solid fa-shield-halved"></i> Insurance Assistance</span>
+    <span><i class="fa-solid fa-location-dot"></i> Faridabad, Haryana</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- TRUST -->
+<div class="container">
+ <div class="trust">
+  <div class="trust-item">
+   <div class="trust-icon"><i class="fa-solid fa-handshake"></i></div>
+   <div><strong>Personal Assistance</strong><small>Insurance enquiry support</small></div>
+  </div>
+  <div class="trust-item">
+   <div class="trust-icon"><i class="fa-solid fa-layer-group"></i></div>
+   <div><strong>Multiple Categories</strong><small>Life, health and motor</small></div>
+  </div>
+  <div class="trust-item">
+   <div class="trust-icon"><i class="fa-solid fa-location-dot"></i></div>
+   <div><strong>Office Location</strong><small>Visit our Faridabad office</small></div>
+  </div>
+ </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+ <div class="container">
+  <div class="section-head">
+   <small>OUR SERVICES</small>
+   <h2>Explore Insurance Options</h2>
+   <p>Discover different insurance categories and request more information.</p>
+  </div>
+
+  <div class="services-grid">
+   <div class="service-card">
+    <div class="service-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+    <h3>Life Insurance</h3>
+    <p>Explore life insurance products and understand available protection and policy benefits.</p>
+    <a href="#enquiry" onclick="chooseCategory('Life Insurance')">ENQUIRE NOW →</a>
+   </div>
+
+   <div class="service-card">
+    <div class="service-icon"><i class="fa-solid fa-hospital"></i></div>
+    <h3>Health Insurance</h3>
+    <p>Explore health coverage options and understand policy terms and features.</p>
+    <a href="#enquiry" onclick="chooseCategory('Health Insurance')">ENQUIRE NOW →</a>
+   </div>
+
+   <div class="service-card">
+    <div class="service-icon"><i class="fa-solid fa-car-side"></i></div>
+    <h3>Car Insurance</h3>
+    <p>Explore motor insurance options for your car and learn about coverage.</p>
+    <a href="#enquiry" onclick="chooseCategory('Car Insurance')">ENQUIRE NOW →</a>
+   </div>
+
+   <div class="service-card">
+    <div class="service-icon"><i class="fa-solid fa-motorcycle"></i></div>
+    <h3>Bike Insurance</h3>
+    <p>Learn about two-wheeler insurance and available policy options.</p>
+    <a href="#enquiry" onclick="chooseCategory('Bike Insurance')">ENQUIRE NOW →</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+ <div class="container about-grid">
+  <div class="about-visual">
+   <i class="fa-solid fa-building-shield"></i>
+   <h3>BHAWANI<br>SMVD FINSERV</h3>
+   <p>Your local destination for exploring insurance information and requesting assistance.</p>
+  </div>
+
+  <div class="about-text">
+   <small>ABOUT OUR BUSINESS</small>
+   <h2>Making Insurance Easier To Understand</h2>
+   <p>
+    BHAWANI SMVD FINSERV is an insurance agency based in Faridabad, Haryana.
+    We aim to help visitors explore insurance categories and request
+    assistance with their insurance requirements.
+   </p>
+
+   <div class="check-grid">
+    <span><i class="fa-solid fa-circle-check"></i>Easy Enquiry</span>
+    <span><i class="fa-solid fa-circle-check"></i>Personal Assistance</span>
+    <span><i class="fa-solid fa-circle-check"></i>Multiple Categories</span>
+    <span><i class="fa-solid fa-circle-check"></i>Office Support</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ENQUIRY -->
+<section class="enquiry-section" id="enquiry">
+ <div class="container">
+  <div class="section-head">
+   <small>LET'S CONNECT</small>
+   <h2>Request An Enquiry</h2>
+   <p>Fill in your details. Choose WhatsApp or Email to send your enquiry.</p>
+  </div>
+
+  <form class="form-card" id="enquiryForm">
+   <div class="form-grid">
+
+    <div class="field">
+     <label>Full Name *</label>
+     <input id="customerName" type="text" placeholder="Enter your full name" maxlength="70" required>
+    </div>
+
+    <div class="field">
+     <label>Mobile Number *</label>
+     <input id="customerPhone" type="tel" inputmode="numeric"
+      placeholder="10 digit mobile number" maxlength="10"
+      pattern="[6-9][0-9]{9}" required>
+    </div>
+
+    <div class="field">
+     <label>Insurance Category *</label>
+     <select id="insuranceType" required>
+      <option value="">Choose insurance</option>
+      <option>Life Insurance</option>
+      <option>Health Insurance</option>
+      <option>Car Insurance</option>
+      <option>Bike Insurance</option>
+     </select>
+    </div>
+
+    <div class="field">
+     <label>Preferred Contact Method</label>
+     <select id="contactMethod">
+      <option>WhatsApp</option>
+      <option>Email</option>
+      <option>Phone Call</option>
+     </select>
+    </div>
+
+    <div class="field full">
+     <label>Your Message</label>
+     <textarea id="customerMessage" maxlength="500"
+      placeholder="Tell us what information you need..."></textarea>
+    </div>
+
+   </div>
+
+   <label class="consent">
+    <input type="checkbox" id="consent" required>
+    <span>I agree to be contacted regarding this enquiry. I understand that submitting this form does not purchase an insurance policy.</span>
+   </label>
+
+   <button type="submit" class="submit-btn">
+    Prepare My Enquiry <i class="fa-solid fa-arrow-right"></i>
+   </button>
+
+   <p class="form-note">
+    Your details are placed into a message for you to send through WhatsApp or Email.
+    Do not enter Aadhaar, PAN, bank account information, passwords or medical records.
+   </p>
+
+   <div class="send-options" id="sendOptions">
+    <h3><i class="fa-solid fa-circle-check"></i> Your enquiry is ready!</h3>
+    <p>Choose where you want to send your enquiry. Please press Send in the opened app to complete delivery.</p>
+    <div class="send-buttons">
+     <a href="#" id="whatsappLink" class="whatsapp" target="_blank" rel="noopener">
+      <i class="fa-brands fa-whatsapp"></i> Send on WhatsApp
+     </a>
+     <a href="#" id="emailLink" class="email">
+      <i class="fa-solid fa-envelope"></i> Send by Email
+     </a>
+    </div>
+   </div>
+
+  </form>
+ </div>
+</section>
+
+<!-- OFFICE -->
+<section id="office">
+ <div class="container">
+  <div class="section-head">
+   <small>VISIT OUR OFFICE</small>
+   <h2>Our Office Location</h2>
+   <p>We welcome enquiries at our Faridabad office.</p>
+  </div>
+
+  <div class="office-card">
+   <div>
+    <i class="fa-solid fa-location-dot location-icon"></i>
+    <h3>BHAWANI SMVD FINSERV</h3>
+    <p>
+     Shop No 19, Gounchhi Mandi, Police Chowki,
+     Ballabhgarh-Sohna Rd, near Sanjay Colony,
+     Block F, Sanjay Colony, Sector 23,
+     Faridabad, Haryana 121005.
+    </p>
+    <a href="https://maps.app.goo.gl/Fd6C5vSvGYoimyRXA?g_st=ac"
+       target="_blank" rel="noopener" class="btn btn-gold">
+     <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+    </a>
+   </div>
+
+   <div class="office-details">
+    <div>
+     <i class="fa-solid fa-phone"></i>
+     <span>097116 63996</span>
+    </div>
+    <div>
+     <i class="fa-solid fa-envelope"></i>
+     <span>bhawanismvdfinserv19@gmail.com</span>
+    </div>
+    <div>
+     <i class="fa-solid fa-map-pin"></i>
+     <span>Sector 23, Faridabad, Haryana 121005</span>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:white">
+ <div class="container">
+  <div class="section-head">
+   <small>CONTACT US</small>
+   <h2>We Are Here To Help</h2>
+   <p>Connect with BHAWANI SMVD FINSERV.</p>
+  </div>
+
+  <div class="contact-grid">
+   <div class="contact-card">
+    <i class="fa-solid fa-phone"></i>
+    <h3>Call Us</h3>
+    <p>097116 63996</p>
+    <p><a href="tel:+919711663996">Call Now</a></p>
+   </div>
+
+   <div class="contact-card">
+    <i class="fa-brands fa-whatsapp"></i>
+    <h3>WhatsApp</h3>
+    <p>Send us your enquiry.</p>
+    <p><a href="https://wa.me/919711663996" target="_blank" rel="noopener">Chat Now</a></p>
+   </div>
+
+   <div class="contact-card">
+    <i class="fa-solid fa-envelope"></i>
+    <h3>Email Us</h3>
+    <p>bhawanismvdfinserv19@gmail.com</p>
+    <p><a href="mailto:bhawanismvdfinserv19@gmail.com">Send Email</a></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+ <div class="container">
+  <div class="footer-top">
+   <div class="footer-brand">
+    <div class="brand">
+     <div class="brand-logo"><i class="fa-solid fa-shield-halved"></i></div>
+     <div>
+      <div class="brand-name">BHAWANI SMVD FINSERV</div>
+      <div class="brand-sub">INSURANCE SERVICES</div>
+     </div>
+    </div>
+    <p>Explore insurance information and request assistance for your insurance requirements in Faridabad, Haryana.</p>
+   </div>
+
+   <div class="footer-links">
+    <h4>QUICK LINKS</h4>
+    <a href="#home">Home</a>
+    <a href="#services">Insurance Services</a>
+    <a href="#about">About Us</a>
+    <a href="#enquiry">Enquiry</a>
+    <a href="#office">Office Location</a>
+   </div>
+
+   <div class="footer-links">
+    <h4>CONTACT</h4>
+    <a href="tel:+919711663996">097116 63996</a>
+    <a href="mailto:bhawanismvdfinserv19@gmail.com">Email Us</a>
+    <a href="https://maps.app.goo.gl/Fd6C5vSvGYoimyRXA?g_st=ac" target="_blank" rel="noopener">Office Directions</a>
+   </div>
+  </div>
+
+  <div class="footer-bottom">
+   <strong>IMPORTANT DISCLAIMER</strong>
+   <div class="disclaimer">
+    This website is an informational and enquiry platform.
+    Insurance policies are issued by the respective insurers,
+    subject to eligibility, underwriting, policy terms and conditions.
+    Product availability, premium and coverage are determined by the insurer.
+    BHAWANI SMVD FINSERV does not guarantee policy approval or claim settlement.
+    Any insurer names, logos or products must only be displayed with appropriate authorisation.
+    The agency's regulatory and intermediary status should be represented accurately.
+   </div>
+   <div class="copyright">
+    © <span id="year"></span> BHAWANI SMVD FINSERV. All Rights Reserved.
+   </div>
+  </div>
+ </div>
+</footer>
+
+<script>
+const PHONE = "919711663996";
+const EMAIL = "bhawanismvdfinserv19@gmail.com";
+
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("open");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  document.getElementById("navLinks").classList.remove("open");
+ });
+});
+
+function chooseCategory(value){
+ document.getElementById("insuranceType").value=value;
+}
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+const phoneInput=document.getElementById("customerPhone");
+phoneInput.addEventListener("input",()=>{
+ phoneInput.value=phoneInput.value.replace(/\D/g,"").slice(0,10);
+});
+
+document.getElementById("enquiryForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const name=document.getElementById("customerName").value.trim();
+ const phone=document.getElementById("customerPhone").value.trim();
+ const category=document.getElementById("insuranceType").value;
+ const method=document.getElementById("contactMethod").value;
+ const message=document.getElementById("customerMessage").value.trim();
+
+ if(!/^[6-9]\d{9}$/.test(phone)){
+  alert("Please enter a valid 10-digit Indian mobile number.");
+  return;
+ }
+
+ if(!document.getElementById("consent").checked){
+  alert("Please accept the contact consent.");
+  return;
+ }
+
+ const text =
+ "NEW INSURANCE ENQUIRY\n\n"+
+ "Business: BHAWANI SMVD FINSERV\n"+
+ "Customer Name: "+name+"\n"+
+ "Customer Phone: "+phone+"\n"+
+ "Insurance Category: "+category+"\n"+
+ "Preferred Contact: "+method+"\n"+
+ "Message: "+(message || "No additional message")+"\n\n"+
+ "Submitted from BHAWANI SMVD FINSERV website.";
+
+ const encoded=encodeURIComponent(text);
+
+ document.getElementById("whatsappLink").href=
+  "https://wa.me/"+PHONE+"?text="+encoded;
+
+ document.getElementById("emailLink").href=
+  "mailto:"+EMAIL+
+  "?subject="+encodeURIComponent("New Insurance Enquiry - "+category)+
+  "&body="+encoded;
+
+ const options=document.getElementById("sendOptions");
+ options.style.display="block";
+ options.scrollIntoView({behavior:"smooth",block:"center"});
+});
+</script>
+
+</body>
+</html>
